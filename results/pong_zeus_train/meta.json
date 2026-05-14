@@ -1,0 +1,16 @@
+{
+  "model": "dreamerv3",
+  "env": "unknown",
+  "task": "unknown",
+  "script": "train",
+  "steps": 2000,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti, 285.00, 12282",
+  "env_info": {
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]",
+    "jax": "0.4.33",
+    "jax_devices": [
+      "TFRT_CPU_0"
+    ],
+    "zeus": "0.11.0.post1"
+  }
+}

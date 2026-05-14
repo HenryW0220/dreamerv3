@@ -69,6 +69,7 @@ class Agent(embodied.Agent):
     assert not (obs_space.keys() & ext_space.keys()), (obs_space, ext_space)
     assert not (act_space.keys() & ext_space.keys()), (act_space, ext_space)
 
+    import jax as _jax; _jax.config.update('jax_platforms', 'cpu')
     available = jax.devices()
     elements.print(f'JAX devices ({jax.device_count()}):', available)
     if self.jaxcfg.expect_devices > 0:
